@@ -15,3 +15,6 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **focus-chamber:** Immersive timer with setup/active/complete phases, SVG ring progress, reflection card, session history.
 - **rituals-world:** Ritual CRUD with time-of-day groups, energy filter, completion celebration, create/edit forms.
 - **dream-atlas:** Freeform draggable card canvas with color tags, detail overlay, create/edit/archive.
+- **archive-gallery:** Unified gallery of completed sessions, archived rituals/dreams, and mood entries with type filters.
+- **chronicle-timeline:** Date-grouped timeline with mood logging, aggregated from all entity stores.
+- **theme-lab:** Palette presets, motion/blur/particle sliders, contrast and typography controls.

@@ -53,9 +53,9 @@
 ### Epic 4: Memory & Customization
 | Domain | Status |
 |---|---|
-| archive-gallery | ⚪ UNBUILT |
-| chronicle-timeline | ⚪ UNBUILT |
-| theme-lab | ⚪ UNBUILT |
+| archive-gallery | 🟢 SEALED |
+| chronicle-timeline | 🟢 SEALED |
+| theme-lab | 🟢 SEALED |
 
 ### Epic 5: Seed Content & Polish
 | Domain | Status |

@@ -9,7 +9,7 @@
 - [x] **Epic 1: Foundation & Atmosphere** — SHIPPED (archived)
 - [x] **Epic 2: Entry & Navigation** — SHIPPED (archived)
 - [x] **Epic 3: Core Worlds** — SHIPPED (archived)
-- [ ] **Epic 4: Memory & Customization** — `docs/epics/eclipse-memory-customization.md`
+- [x] **Epic 4: Memory & Customization** — SHIPPED (archived)
 - [ ] **Epic 5: Seed Content & Polish** — `docs/epics/eclipse-seed-polish.md`
 
 ---
