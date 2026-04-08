@@ -3,3 +3,7 @@
 _All shipped features and architectural milestones are recorded here upon domain seal._
 
 ---
+
+## v0.1.0
+
+- **foundation-data-layer:** TypeScript types for all 6 entities, localStorage CRUD service with 16 passing tests, seed data loader.

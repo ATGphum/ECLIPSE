@@ -32,7 +32,7 @@
 ### Epic 1: Foundation & Atmosphere
 | Domain | Status |
 |---|---|
-| foundation-data-layer | ⚪ UNBUILT |
+| foundation-data-layer | 🟢 SEALED |
 | foundation-motion-system | ⚪ UNBUILT |
 | foundation-design-primitives | ⚪ UNBUILT |
 
