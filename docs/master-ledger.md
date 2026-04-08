@@ -46,7 +46,7 @@
 ### Epic 3: Core Worlds
 | Domain | Status |
 |---|---|
-| focus-chamber | ⚪ UNBUILT |
+| focus-chamber | 🟢 SEALED |
 | rituals-world | ⚪ UNBUILT |
 | dream-atlas | ⚪ UNBUILT |
 
