@@ -10,3 +10,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **foundation-motion-system:** Framer Motion primitives, PageTransition, AmbientFloat, GlowOrb, ParallaxLayer, ReducedMotionContext.
 - **foundation-design-primitives:** GlassPanel, GlowButton, TextInput, SkeletonGlow — doctrine-compliant UI atoms.
 - **entry-screen:** Cinematic eclipse object with reactive halo, staggered reveal, Enter CTA with blur exit transition.
+- **onboarding-flow:** 4-step onboarding (archetype, orbit, name, arrival) with seed data loading and dramatic arrival.

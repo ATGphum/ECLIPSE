@@ -12,5 +12,5 @@ Build the cinematic entry sequence, onboarding flow, and Universe Home hub — t
 ## Domain Checklist
 
 - [x] `/architect entry-screen` — SHIPPED — Full-screen cinematic eclipse object, reactive light halo, "Enter" CTA, premium intro motion sequence (darkness → pulse → eclipse forms → UI emerges)
-- [ ] `/architect onboarding-flow` — Multi-step onboarding: archetype selection (5 options with visual previews), orbit selection (5 options), optional universe naming, dramatic arrival transition
+- [x] `/architect onboarding-flow` — SHIPPED — Multi-step onboarding: archetype selection (5 options with visual previews), orbit selection (5 options), optional universe naming, dramatic arrival transition
 - [ ] `/architect universe-home` — Orbital/node-based navigation hub, central celestial core, orbiting world nodes (6 destinations), date/time display, state summary, ambient hover reactions, route transitions
