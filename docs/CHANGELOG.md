@@ -13,3 +13,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **onboarding-flow:** 4-step onboarding (archetype, orbit, name, arrival) with seed data loading and dramatic arrival.
 - **universe-home:** Orbital navigation hub with CelestialCore, WorldNodes, DateDisplay, NavigationBar, state summary.
 - **focus-chamber:** Immersive timer with setup/active/complete phases, SVG ring progress, reflection card, session history.
+- **rituals-world:** Ritual CRUD with time-of-day groups, energy filter, completion celebration, create/edit forms.

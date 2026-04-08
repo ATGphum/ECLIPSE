@@ -47,7 +47,7 @@
 | Domain | Status |
 |---|---|
 | focus-chamber | 🟢 SEALED |
-| rituals-world | ⚪ UNBUILT |
+| rituals-world | 🟢 SEALED |
 | dream-atlas | ⚪ UNBUILT |
 
 ### Epic 4: Memory & Customization

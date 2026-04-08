@@ -12,5 +12,5 @@ Build the three primary functional worlds — Focus Chamber, Rituals, and Dream 
 ## Domain Checklist
 
 - [x] `/architect focus-chamber` — SHIPPED — Session duration selection, intention input, start/pause/resume/end controls, central timer object, ambient environment contraction during session, completion moment, after-session reflection card, session history sidebar
-- [ ] `/architect rituals-world` — Ritual CRUD (create/edit/delete), category + time-of-day + energy type assignment, grouped display (morning/day/evening/anytime), drag-to-reorder (magnetic feel), mark complete with micro-celebration, filter controls, archive rituals
+- [x] `/architect rituals-world` — SHIPPED — Ritual CRUD (create/edit/delete), category + time-of-day + energy type assignment, grouped display (morning/day/evening/anytime), drag-to-reorder (magnetic feel), mark complete with micro-celebration, filter controls, archive rituals
 - [ ] `/architect dream-atlas` — Floating card canvas, create/edit/archive dream entries, drag to reposition (inertial), color tagging, expand for detail view, layered z-index composition, connection hints between related cards
