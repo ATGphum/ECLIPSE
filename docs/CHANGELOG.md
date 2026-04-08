@@ -14,3 +14,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **universe-home:** Orbital navigation hub with CelestialCore, WorldNodes, DateDisplay, NavigationBar, state summary.
 - **focus-chamber:** Immersive timer with setup/active/complete phases, SVG ring progress, reflection card, session history.
 - **rituals-world:** Ritual CRUD with time-of-day groups, energy filter, completion celebration, create/edit forms.
+- **dream-atlas:** Freeform draggable card canvas with color tags, detail overlay, create/edit/archive.
