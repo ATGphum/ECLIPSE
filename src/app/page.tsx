@@ -1,9 +1,25 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { EntryScreen } from '@/components/entry/EntryScreen';
+import { isOnboarded } from '@/lib/storage';
+
 export default function Home() {
-  return (
-    <div className="flex flex-1 items-center justify-center min-h-screen bg-void">
-      <h1 className="font-display text-4xl font-bold text-silver-mist tracking-tight">
-        ECLIPSE
-      </h1>
-    </div>
-  );
+  const router = useRouter();
+  const [checking, setChecking] = useState(true);
+
+  useEffect(() => {
+    if (isOnboarded()) {
+      router.replace('/universe');
+    } else {
+      setChecking(false);
+    }
+  }, [router]);
+
+  if (checking) {
+    return <div className="fixed inset-0 bg-void" />;
+  }
+
+  return <EntryScreen />;
 }

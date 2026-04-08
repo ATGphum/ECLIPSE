@@ -39,7 +39,7 @@
 ### Epic 2: Entry & Navigation
 | Domain | Status |
 |---|---|
-| entry-screen | ⚪ UNBUILT |
+| entry-screen | 🟢 SEALED |
 | onboarding-flow | ⚪ UNBUILT |
 | universe-home | ⚪ UNBUILT |
 

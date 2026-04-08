@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Syne, Inter, JetBrains_Mono } from "next/font/google";
+import { ReducedMotionProvider } from "@/contexts/ReducedMotionContext";
 import "./globals.css";
 
 const syne = Syne({
@@ -39,7 +40,9 @@ export default function RootLayout({
       className={`${syne.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-void text-silver-mist font-body">
-        {children}
+        <ReducedMotionProvider>
+          {children}
+        </ReducedMotionProvider>
       </body>
     </html>
   );
