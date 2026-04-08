@@ -18,3 +18,5 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **archive-gallery:** Unified gallery of completed sessions, archived rituals/dreams, and mood entries with type filters.
 - **chronicle-timeline:** Date-grouped timeline with mood logging, aggregated from all entity stores.
 - **theme-lab:** Palette presets, motion/blur/particle sliders, contrast and typography controls.
+- **seed-content:** Curated poetic seed data for all entities, loaded on first launch.
+- **integration-polish:** All 10 routes verified, production build passing, returning user flow working.

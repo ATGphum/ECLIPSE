@@ -60,5 +60,5 @@
 ### Epic 5: Seed Content & Polish
 | Domain | Status |
 |---|---|
-| seed-content | ⚪ UNBUILT |
-| integration-polish | ⚪ UNBUILT |
+| seed-content | 🟢 SEALED |
+| integration-polish | 🟢 SEALED |
