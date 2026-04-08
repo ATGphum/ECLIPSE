@@ -8,3 +8,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 
 - **foundation-data-layer:** TypeScript types for all 6 entities, localStorage CRUD service with 16 passing tests, seed data loader.
 - **foundation-motion-system:** Framer Motion primitives, PageTransition, AmbientFloat, GlowOrb, ParallaxLayer, ReducedMotionContext.
+- **foundation-design-primitives:** GlassPanel, GlowButton, TextInput, SkeletonGlow — doctrine-compliant UI atoms.

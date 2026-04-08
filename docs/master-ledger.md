@@ -34,7 +34,7 @@
 |---|---|
 | foundation-data-layer | 🟢 SEALED |
 | foundation-motion-system | 🟢 SEALED |
-| foundation-design-primitives | ⚪ UNBUILT |
+| foundation-design-primitives | 🟢 SEALED |
 
 ### Epic 2: Entry & Navigation
 | Domain | Status |
