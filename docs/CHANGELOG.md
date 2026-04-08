@@ -11,3 +11,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **foundation-design-primitives:** GlassPanel, GlowButton, TextInput, SkeletonGlow — doctrine-compliant UI atoms.
 - **entry-screen:** Cinematic eclipse object with reactive halo, staggered reveal, Enter CTA with blur exit transition.
 - **onboarding-flow:** 4-step onboarding (archetype, orbit, name, arrival) with seed data loading and dramatic arrival.
+- **universe-home:** Orbital navigation hub with CelestialCore, WorldNodes, DateDisplay, NavigationBar, state summary.

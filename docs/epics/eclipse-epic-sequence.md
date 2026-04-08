@@ -7,7 +7,7 @@
 ## Execution Order
 
 - [x] **Epic 1: Foundation & Atmosphere** — SHIPPED (archived)
-- [ ] **Epic 2: Entry & Navigation** — `docs/epics/eclipse-entry-navigation.md`
+- [x] **Epic 2: Entry & Navigation** — SHIPPED (archived)
 - [ ] **Epic 3: Core Worlds** — `docs/epics/eclipse-core-worlds.md`
 - [ ] **Epic 4: Memory & Customization** — `docs/epics/eclipse-memory-customization.md`
 - [ ] **Epic 5: Seed Content & Polish** — `docs/epics/eclipse-seed-polish.md`

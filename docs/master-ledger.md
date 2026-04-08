@@ -41,7 +41,7 @@
 |---|---|
 | entry-screen | 🟢 SEALED |
 | onboarding-flow | 🟢 SEALED |
-| universe-home | ⚪ UNBUILT |
+| universe-home | 🟢 SEALED |
 
 ### Epic 3: Core Worlds
 | Domain | Status |
