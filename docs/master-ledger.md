@@ -33,7 +33,7 @@
 | Domain | Status |
 |---|---|
 | foundation-data-layer | 🟢 SEALED |
-| foundation-motion-system | ⚪ UNBUILT |
+| foundation-motion-system | 🟢 SEALED |
 | foundation-design-primitives | ⚪ UNBUILT |
 
 ### Epic 2: Entry & Navigation
